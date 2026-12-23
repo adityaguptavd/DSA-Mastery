@@ -1,3 +1,4 @@
+// KMP Algorithm -> Knuth–Morris–Pratt Algorithm
 class Solution {
     void buildLPS(
         const string& needle,
